@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alien Shooter 🚀</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>🚀 ALIEN SHOOTER 👾</h1>
+
+  <div id="hud">
+    <div id="score-box">⭐ Score: <span id="score">0</span></div>
+    <div id="lives-box">❤️ Lives: <span id="lives">3</span></div>
+    <div id="level-box">🌟 Level: <span id="level">1</span></div>
+  </div>
+
+  <canvas id="gameCanvas"></canvas>
+
+  <div id="controls">
+    Move: <span>← →</span> or <span>A D</span> &nbsp;|&nbsp;
+    Shoot: <span>Space</span> or <span>Tap</span>
+  </div>
+
+  <!-- Overlay for Start / Game Over screens -->
+  <div id="overlay">
+    <h2 id="overlay-title">🚀 ALIEN SHOOTER</h2>
+    <p id="overlay-msg">Destroy all the aliens before they reach you!</p>
+    <p id="overlay-score" class="hidden"></p>
+    <button id="overlay-btn">▶ START GAME</button>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
